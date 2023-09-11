@@ -1,0 +1,1 @@
+Ik ben begonnen om ideeën op te doen om zo tot een eigen iteratie te komen, ik heb inspiratie opgedaan op de website Dribble.
