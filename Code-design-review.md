@@ -4,7 +4,7 @@
 
 Ik heb bij Ivar gekeken naar zijn opzet van zijn project. De structuur was anders dan die van mij, daarom hebben we samen gekeken hoe de data bij hem wordt getoond en bij mij. 
 
-Ik heb wat [``issues``](https://github.com/IvarSchuyt/your-tribe-for-life-profile-card/issues) in zijn repo gemaakt bij Ivar.
+Ik heb wat [``issues``](https://github.com/IvarSchuyt/your-tribe-for-life-profile-card/issues) in zijn repo gemaakt.
 
 
 ***
