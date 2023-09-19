@@ -55,6 +55,35 @@ En vervolgens kan ik dit gebruiken in de svelte file:
 
 ***
 
+### Nesting css
+
+Ik heb tijdens dit project gebruik gemaakt van css nesting, erg handig vind ik zelf. Ook de eerste keer dat ik hier mee heb gewerkt.
+
+```css
+  .personal_info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    width: 35vw;
+    height: 100%;
+
+    & .name p {
+      opacity: 0.7;
+      text-align: center;
+    }
+
+    & .picture img {
+      width: 100%;
+      border-radius: 50%;
+      border: 3px solid var(--textcolor);
+    }
+  }
+```
+
+***
+
+
 ### Responsive 
 
 Het visitekaartje is responsive gemaakt doormiddel van media queries, hier code hoe het is opgebouwd:
