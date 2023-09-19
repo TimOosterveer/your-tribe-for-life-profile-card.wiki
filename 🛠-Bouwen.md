@@ -23,6 +23,21 @@ export async function load({ fetch, request }) {
 }
 ```
 
+Er deden zich veel problemen voordat het werkend was, je moest ook in ``prismicio.js`` de juiste route aangeven. Dit duurde even voordat ik hier achter was. het is het werkend op deze manier.
+
+```js
+const routes = [
+  {
+    type: "profilecard",
+    path: "/",
+  },
+  // {
+  //   type: "page",
+  //   path: "/:uid",
+  // },
+];
+````
+
 Doormiddel van deze code kan ik de data ophalen:
 
 ```js
@@ -37,3 +52,6 @@ En vervolgens kan ik dit gebruiken in de svelte file:
         {data.slices[0].primary.lastename[0].text}
       </h1>
 ```
+
+***
+
