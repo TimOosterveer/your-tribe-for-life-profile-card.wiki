@@ -1,0 +1,1 @@
+Het was even uitzoeken waar ik mijn visitekaartje ging hosten, dit is gelukt via vercel. Werkt erg prettig en is redelijk snel in gebruik. De website is te vinden op: https://carddikketimo.vercel.app/
