@@ -8,5 +8,5 @@
 
 * 🖲 [Testen](https://github.com/DikkeTimo/your-tribe-for-life-profile-card/wiki/🖲-Testen)
 
-* 💭 [Feedback](https://github.com/DikkeTimo/your-tribe-for-life-profile-card/wiki/Feedback)
+* 💭 [Feedback](https://github.com/DikkeTimo/your-tribe-for-life-profile-card/wiki/Code-design-review)
 
