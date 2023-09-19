@@ -55,3 +55,42 @@ En vervolgens kan ik dit gebruiken in de svelte file:
 
 ***
 
+### Responsive 
+
+Het visitekaartje is responsive gemaakt doormiddel van media queries, hier code hoe het is opgebouwd:
+
+```css
+  @media (max-width: 1051px) {
+      
+      .card {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .personal_info {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        width: 100%;
+      }
+    }
+
+
+    @media (max-width: 515px) { 
+      .about_me {
+        display: flex;
+        flex-direction: column;
+        width: fit-content;
+      }
+
+      .story {
+        width: 100%;
+        margin-top: 1rem;
+      }
+
+      h3, p {
+        width: 200px;
+      }
+    }
+```
+
