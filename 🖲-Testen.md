@@ -1,0 +1,1 @@
+Ik heb voor het visitekaartje niet veel testen uitgevoerd, wel is het visitekaartje op responsiveness getest. Dit deed ik door verschillende scherm formaten te kijken hoe mijn website zich gedroeg.
